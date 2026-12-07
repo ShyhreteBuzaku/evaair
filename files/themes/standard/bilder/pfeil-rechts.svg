@@ -1,0 +1,11 @@
+<svg id="Icon_ionic-ios-arrow-dropright" data-name="Icon ionic-ios-arrow-dropright" xmlns="http://www.w3.org/2000/svg" width="38.409" height="38.409" viewBox="0 0 38.409 38.409">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <path id="Pfad_3" data-name="Pfad 3" class="cls-1" d="M14.94,10.5a1.789,1.789,0,0,1,2.521,0l8.808,8.836a1.78,1.78,0,0,1,.055,2.456L17.646,30.5a1.779,1.779,0,1,1-2.521-2.511L22.5,20.5,14.94,13.013A1.761,1.761,0,0,1,14.94,10.5Z" transform="translate(0.082 -1.306)"/>
+  <path id="Pfad_4" data-name="Pfad 4" class="cls-1" d="M3.375,22.58a19.2,19.2,0,1,0,19.2-19.2A19.2,19.2,0,0,0,3.375,22.58Zm2.955,0A16.243,16.243,0,0,1,34.065,11.094,16.243,16.243,0,1,1,11.094,34.065,16.11,16.11,0,0,1,6.33,22.58Z" transform="translate(-3.375 -3.375)"/>
+</svg>
